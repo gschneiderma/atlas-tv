@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tv-builds/
+audit-report.json
+*.log
+.DS_Store
+.env
+.env.*
